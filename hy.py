@@ -229,5 +229,6 @@ while True:
     elif n==5:
         if stack:
             print("stack is not empty")
+            
         else:
             print("Stack is not empty")
